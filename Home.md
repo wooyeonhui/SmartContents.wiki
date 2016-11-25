@@ -13,6 +13,8 @@
 `우리가 해야할 일은 끊임없이 호기심을 갖고 새로운 생각을 시험해보고 새로운 인상을 받는 것이다.
 
 What we have to do is to be forever curiously testing new opinions and courting new impressions.`
+
+
 `교육은 암기를 얼마나 열심히 했는지, 혹은 얼마나 많이 아는지가 아니다. 교육은 아는 것과 모르는 것을 구분할 줄 아는 능력이다.
 
 An education isn't how much you have committed to memory, or even how much you know. It's being able to differentiate between what you do know and what you don't.`
