@@ -41,4 +41,4 @@
 [[1. link와 import]]
 [[2. 코드 경량화(minify)]]
 * [[library]]
-[[-fontello[[
+[[-fontello]]
