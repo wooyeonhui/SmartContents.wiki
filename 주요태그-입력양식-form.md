@@ -34,8 +34,6 @@
         </form>
 여러개 선택:ctrl키를 누루면서 선택 (multiple)
 
-***
-
 <form action="http://localhost/order.php">
             <p>
                 <h1>색상(단일선택)</h1>
@@ -54,3 +52,11 @@
 
 
 ***
+
+* 버튼 
+ <form action="http://localhost/form.php">
+        <input type="text">
+        <input type="submit" value="전송">
+        <input type="button" value="버튼" onclick="alert('hello world')">
+        <input type="reset">
+    </form>
