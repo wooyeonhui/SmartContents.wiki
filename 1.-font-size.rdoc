@@ -1,4 +1,4 @@
-= = = Font-size
+=  Font-size
 
 글꼴의 크기를 지정합니다. 주요 단위로는 px, em, rem이 있습니다.
 
