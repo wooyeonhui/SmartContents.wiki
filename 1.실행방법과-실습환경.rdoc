@@ -1,0 +1,13 @@
+= =  실습방법과 실습환경
+
+<head><body>에 들어감!
+<Script>JavaScript는 여기에!</Script>
+
+* * ㅁ크롬 ->F12번    ㅁ도구->계발자 도구
+* * ㅁos view-develop->developer  단축키 : 커맨드+alt+R
+
+* * 크롬을 사용한다면 다음과 같은 방법으로 자바스크립트를 간단하게 실행해 볼 수 있다.
+
+* * 1. Ctrl+Shift+J (윈도우), 커멘트+Alt+J (OSX) 키를 누른다. 콘솔 탭이 선택된 상태로 개발자 도구가 실행된다.
+
+* * 2. alert('hello world')를 실행한다. 실행 결과 아래와 같이 경고창이 실행된다
