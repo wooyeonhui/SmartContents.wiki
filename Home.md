@@ -35,6 +35,9 @@
 * [[MySQL]]
 * [[인프라]]
 
+***
+
+
 `우리가 해야할 일은 끊임없이 호기심을 갖고 새로운 생각을 시험해보고 새로운 인상을 받는 것이다.
 
 What we have to do is to be forever curiously testing new opinions and courting new impressions.`
