@@ -22,7 +22,7 @@
 
 언어
 * [[JaveScript]]
-* [[Java]]
+* [[Java자바자방]]
 * [[Python & Ruby]]
 * [[정규표현]]
 * [[스크래치]]
