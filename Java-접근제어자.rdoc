@@ -4,27 +4,7 @@
 * * 지금부터 배울 추상 클래스, final, 접근 제어자, 인터페이스 등은 바로 이 규제에 해당하는 것이다. 사려 깊은 규제라면 그것이 목적해야 하는 바는 분명해야 한다. 자유에 질서를 부여함으로서 자유를 촉진하는 것이다. 이번 시간에는 규제 중의 하나인 접근 제어자에 대해서 알아보자.
 == == 접근 제어자
 * * 접근 제어자는 클래스의 맴버(변수와 메소드)들의 접근 권한을 지정한다. 이게 무엇을 의미하는지는 아래의 코드를 보자.
-* * package org.opentutorials.javatutorials.accessmodifier;
-* * class A {
-* *     public String y(){
-* *         return "public void y()";
-* *     }
-* *     private String z(){
-* *         return "public void z()";
-* *     }
-* *     public String x(){
-* *         return z();
-* *     }
-* * }
-* * public class AccessDemo1 {
-* *     public static void main(String[] args) {
-* *         A a = new A();
-* *         System.out.println(a.y());
-* *         // 아래 코드는 오류가 발생한다.
-* *         //System.out.println(a.z());
-* *         System.out.println(a.x());
-* *     }
-* * }
+
 * * package org.opentutorials.javatutorials.accessmodifier;
 class A {
     public String y(){
@@ -47,11 +27,44 @@ public class AccessDemo1 {
     }
 }
 
-* * 
-* * 
-* * 
-* * 
-* * 
-* * 
+* * 접근 제어자가 public이기 때문에 호출 할 수 있다. 그리고 메소드의 내용을 보면 내부적으로 메소드 z를 호출하고 있다. 메소드 z는 정상적으로 호출된다. 왜냐하면 메소드 x와 메소드 z는 같은 클래스의 소속이기 때문이다. 따라서 메소드 x에서 z를 호출 할 수 있는 것이다.
+== 접근 제어자를 사용하는 이유
+* * 접근 제어자는 매우 중요한 개념이다. 하지만 그 중요함은 기본적으로는 이해의 영역이지만 근본적으로는 공감의 영역이다. 규모있는 에플리케이션을 만드는 과정에서 경험하게 되는 수 많은 막장들로 인한 깊은 절망감을 경험해보지 않았다면 접근 제어자와 같은 개념들은 관념적인 것으로 치부되기 쉽다. 에플리케이션이 커진다는 것은 다른 말로 망가질 확률이 커진다는 의미와 같다. 특히 로직이 망가지는 첫번째 용의자는 사용자다. 즉 객체를 사용하는 입장에서 객체 내부적으로 사용하는 변수나 메소드에 접근함으로서 개발자가 의도하지 못한 오동작을 일으키게 되는 것이다.
+* *이런 문제로부터 객체의 로직을 보호하기 위해서는 맴버에 따라서 외부의 접근을 허용하거나 차단해야 할 필요가 생긴다. 마치 은행이 누구나 접근 할 수 있는 창구와 관계자외에는 출입이 엄격하게 통제되는 금고를 구분하고 있는 이유와 같다.
+* * 접근 제어자를 사용하는 또 다른 이유는 사용자에게 객체를 조작 할 수 있는 수단만을 제공함으로서 결과적으로 객체의 사용에 집중 할 수 있도록 돕기 위함이다.
+* * package org.opentutorials.javatutorials.accessmodifier;
+ 
+class Calculator{
+    private int left, right;
+     
+    public void setOprands(int left, int right){
+        this.left = left;
+        this.right = right;
+    }
+    private int _sum(){
+        return this.left+this.right;
+    }
+    public void sumDecoPlus(){
+        System.out.println("++++"+_sum()+"++++");
+    }
+    public void sumDecoMinus(){
+        System.out.println("----"+_sum()+"----");
+    }
+}
+  
+public class CalculatorDemo {
+    public static void main(String[] args) {        
+        Calculator c1 = new Calculator();
+        c1.setOprands(10, 20);
+        c1.sumDecoPlus();
+        c1.sumDecoMinus();
+    }
+}
+* * 실행 결과는 아래와 같다.
+* * ++++30++++
+----30----
+
+* * 우선 인스턴스 필드인 left와 right가 private으로 지정되었다.
+* * int left, right;
 * * 
 * * 
