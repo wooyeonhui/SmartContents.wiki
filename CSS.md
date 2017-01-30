@@ -42,5 +42,8 @@
 2. [[2. 코드 경량화(minify)]]
 * [[library]]
 [[-fontello]]
--Study Deeply-
+## -Study Deeply-
 * [[호환성- CSS ver.1,2 Selector]]
+* [[about IR technique]]
+* [[about SEO]]
+* [[브라우져별 letter spacing]]
