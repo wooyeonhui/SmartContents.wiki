@@ -1,0 +1,14 @@
+= =  Meta태크
+* *  웹페이지에 표현하지않지만 이 웹페이지의 부가적인 정보를 추가할 수 있는곳
+<html>
+ <head>
+   <meta charset="utf-8">
+   <meta name="description" content="생활코딩의 소개자료" >
+   <meta name="keywords" content="코딩,coding,생활코딩,프로그래밍,html,css,,javascript"
+   <meta name="author" content="egoing">
+   <meta http-equiv="refresh" content="30">
+ </head>
+ <body>
+  생활코딩 짱짱맨~
+ </body>
+</html>
