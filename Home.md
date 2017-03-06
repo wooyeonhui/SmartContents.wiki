@@ -13,13 +13,14 @@
 클라이언트
 * [[겁나 빠른 웹 레시피]]
 * [[HTML]]
-### * -CSS
+
+### CSS
 * [[CSS]]
-### * -Javascript
+### Javascript
 * [[웹브라우저 Javascript]]]
 * [[Javascript 사전]]
 * [[jQuery]]
-### * -모바일
+### 모바일
 * [[jQuery Mobile]]
 * [[Twitter Bootstrap]]
 * [[텍스트 큐브 & 티스토리 스킨]]
