@@ -10,7 +10,7 @@
 
 ***
 
-클라이언트
+## 클라이언트
 * [[겁나 빠른 웹 레시피]]
 * [[HTML]]
 
@@ -19,7 +19,7 @@
 * [[CSS]]
 ### Javascript
 
-* [[웹브라우저 Javascript]]]
+* [[웹브라우저 Javascript]]
 * [[Javascript 사전]]
 * [[jQuery]]
 
