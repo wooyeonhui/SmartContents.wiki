@@ -2,7 +2,7 @@
 1. [[jQuery란?]]
 2. [[javascript VS jQuery]]
 3. [[wrapper]]
-4. [[선택자]]
+4. [[jquery선택자]]
 5. [[chain]]
 6. [[event]]
 7. [[엘리먼트 제어]]
